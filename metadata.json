@@ -1,0 +1,6 @@
+{
+  "name": "Kyntra",
+  "description": "Jasa pembuatan dan setup Custom AI Agent yang dirakit khusus buat cara kerja bisnismu dan langsung nyambung ke WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
